@@ -1,0 +1,29 @@
+{
+  "name": "kokoro-reader",
+  "version": "0.0.1",
+  "description": "Local-first read-aloud for Kindle, PDF, articles, and Google Docs — neural TTS runs entirely in your browser via Kokoro-82M",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "compile": "vue-tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "kokoro-js": "^1.2.1",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@wxt-dev/module-vue": "^1.0.2",
+    "typescript": "^5.7.3",
+    "vue-tsc": "^2.2.0",
+    "wxt": "^0.20.25"
+  }
+}
